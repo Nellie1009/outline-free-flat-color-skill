@@ -2,6 +2,15 @@
 
 将照片或文字主题转为无描边、有限色板、极简明暗的色块平涂插画。人物采用圆润萌系 Q 版，动物和静物保留各自结构。
 
+## 效果示例
+
+每张对照图中，左上为原图，右下为色块平涂结果。
+
+<p align="center">
+  <img src="assets/examples/fuji-street.png" alt="富士山街头：原图与色块平涂对照" width="46%" />
+  <img src="assets/examples/strawberry-matcha.png" alt="草莓吐司与抹茶：原图与色块平涂对照" width="46%" />
+</p>
+
 ## 文件
 
 - `SKILL.md`：完整的生图约束，可独立使用。
