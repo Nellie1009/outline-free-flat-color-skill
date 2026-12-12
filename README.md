@@ -4,11 +4,14 @@
 
 ## 效果示例
 
-每张对照图中，左上为原图，右下为色块平涂结果。
+每张对照图中，左侧为原图，右侧为色块平涂结果。
 
 <p align="center">
-  <img src="assets/examples/fuji-street.png" alt="富士山街头：原图与色块平涂对照" height="480" />
-  <img src="assets/examples/strawberry-matcha.png" alt="草莓吐司与抹茶：原图与色块平涂对照" height="480" />
+  <img src="assets/examples/strawberry-matcha-side-by-side.jpg" alt="草莓吐司与抹茶：左侧原图，右侧色块平涂" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/examples/fuji-street-side-by-side.jpg" alt="富士山街头：左侧原图，右侧色块平涂" width="100%" />
 </p>
 
 ## 文件
