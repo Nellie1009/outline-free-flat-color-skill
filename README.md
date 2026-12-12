@@ -7,8 +7,8 @@
 每张对照图中，左上为原图，右下为色块平涂结果。
 
 <p align="center">
-  <img src="assets/examples/fuji-street.png" alt="富士山街头：原图与色块平涂对照" width="46%" />
-  <img src="assets/examples/strawberry-matcha.png" alt="草莓吐司与抹茶：原图与色块平涂对照" width="46%" />
+  <img src="assets/examples/fuji-street.png" alt="富士山街头：原图与色块平涂对照" height="480" />
+  <img src="assets/examples/strawberry-matcha.png" alt="草莓吐司与抹茶：原图与色块平涂对照" height="480" />
 </p>
 
 ## 文件
